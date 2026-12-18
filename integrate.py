@@ -1,6 +1,6 @@
 """
 integrate.py — Phase 2 Integration & Data Quality
-Programming for Data Science (606315) — Course Project
+Programming for Data Science 
 
 Author: Aya Al-sughair
 Student ID: 202410175
